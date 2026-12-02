@@ -1,0 +1,257 @@
+{
+  "Santarém": {
+    "label": "Santarém, Portugal",
+    "km": 153.32,
+    "amount": 55.2
+  },
+  "Marateca": {
+    "label": "Marateca, Portugal",
+    "km": 115.38,
+    "amount": 41.54
+  },
+  "Setúbal": {
+    "label": "Setúbal, Portugal",
+    "km": 91.6,
+    "amount": 32.98
+  },
+  "Évora": {
+    "label": "Évora, Portugal",
+    "km": 259.61,
+    "amount": 93.46
+  },
+  "Vendas Novas": {
+    "label": "Vendas Novas, Portugal",
+    "km": 165.14,
+    "amount": 59.45
+  },
+  "Santa Cruz, Torres Vedras": {
+    "label": "Santa Cruz, Silveira, Torres Vedras, Portugal",
+    "km": 125.83,
+    "amount": 45.3
+  },
+  "Cartaxo": {
+    "label": "Cartaxo, Portugal",
+    "km": 121.87,
+    "amount": 43.87
+  },
+  "Aljustrel": {
+    "label": "Aljustrel, Portugal",
+    "km": 320.34,
+    "amount": 115.32
+  },
+  "Torres Vedras": {
+    "label": "Torres Vedras, Portugal",
+    "km": 92.2,
+    "amount": 33.19
+  },
+  "Azambuja": {
+    "label": "Azambuja, Portugal",
+    "km": 88.77,
+    "amount": 31.96
+  },
+  "Pegões": {
+    "label": "Pegões, Portugal",
+    "km": 138.06,
+    "amount": 49.7
+  },
+  "Águas de Moura": {
+    "label": "Águas de Moura, Marateca, Portugal",
+    "km": 116.51,
+    "amount": 41.94
+  },
+  "Benavente": {
+    "label": "Benavente, Portugal",
+    "km": 101.17,
+    "amount": 36.42
+  },
+  "Ourém": {
+    "label": "Ourém, Portugal",
+    "km": 261.27,
+    "amount": 94.06
+  },
+  "Leiria": {
+    "label": "Leiria, Portugal",
+    "km": 279.68,
+    "amount": 100.68
+  },
+  "Marinha Grande": {
+    "label": "Marinha Grande, Portugal",
+    "km": 264.98,
+    "amount": 95.39
+  },
+  "Viana do Alentejo": {
+    "label": "Viana do Alentejo, Portugal",
+    "km": 312.69,
+    "amount": 112.57
+  },
+  "Constância": {
+    "label": "Constância, Portugal",
+    "km": 247.57,
+    "amount": 89.13
+  },
+  "Tomar": {
+    "label": "Tomar, Portugal",
+    "km": 264.66,
+    "amount": 95.28
+  },
+  "Montargil": {
+    "label": "Montargil, Portugal",
+    "km": 212.72,
+    "amount": 76.58
+  },
+  "Abrantes": {
+    "label": "Abrantes, Portugal",
+    "km": 275.79,
+    "amount": 99.28
+  },
+  "Santiago do Cacém": {
+    "label": "Santiago do Cacém, Portugal",
+    "km": 283.98,
+    "amount": 102.23
+  },
+  "Salvaterra de Magos": {
+    "label": "Salvaterra de Magos, Portugal",
+    "km": 111.9,
+    "amount": 40.28
+  },
+  "Comporta": {
+    "label": "Comporta, Portugal",
+    "km": 232.31,
+    "amount": 83.63
+  },
+  "Bombarral": {
+    "label": "Bombarral, Portugal",
+    "km": 136.24,
+    "amount": 49.05
+  },
+  "Caldas da Rainha": {
+    "label": "Caldas da Rainha, Portugal",
+    "km": 178.89,
+    "amount": 64.4
+  },
+  "Mação": {
+    "label": "Mação, Portugal",
+    "km": 319.03,
+    "amount": 114.85
+  },
+  "Sesimbra": {
+    "label": "Sesimbra, Portugal",
+    "km": 94.98,
+    "amount": 34.19
+  },
+  "Alcácer do Sal": {
+    "label": "Alcácer do Sal, Portugal",
+    "km": 176.02,
+    "amount": 63.37
+  },
+  "Pinhal Novo": {
+    "label": "Pinhal Novo, Portugal",
+    "km": 66.75,
+    "amount": 24.03
+  },
+  "Chamusca": {
+    "label": "Chamusca, Portugal",
+    "km": 204.93,
+    "amount": 73.77
+  },
+  "Montemor-o-Novo": {
+    "label": "Montemor-o-Novo, Portugal",
+    "km": 196.96,
+    "amount": 70.91
+  },
+  "Figueira da Foz": {
+    "label": "Figueira da Foz, Portugal",
+    "km": 387.05,
+    "amount": 139.34
+  },
+  "Coimbra": {
+    "label": "Coimbra, Portugal",
+    "km": 395.09,
+    "amount": 142.23
+  },
+  "Beja": {
+    "label": "Beja, Portugal",
+    "km": 346.88,
+    "amount": 124.88
+  },
+  "Pombal": {
+    "label": "Pombal, Portugal",
+    "km": 326.07,
+    "amount": 117.39
+  },
+  "Elvas": {
+    "label": "Elvas, Portugal",
+    "km": 408.97,
+    "amount": 147.23
+  },
+  "Portalegre": {
+    "label": "Portalegre, Portugal",
+    "km": 447.08,
+    "amount": 160.95
+  },
+  "Cantanhede": {
+    "label": "Cantanhede, Portugal",
+    "km": 431.09,
+    "amount": 155.19
+  },
+  "Sines": {
+    "label": "Sines, Portugal",
+    "km": 311.14,
+    "amount": 112.01
+  },
+  "Alverca do Ribatejo": {
+    "label": "Alverca do Ribatejo, Portugal",
+    "km": 37.57,
+    "amount": 13.53
+  },
+  "Cascais": {
+    "label": "Cascais, Portugal",
+    "km": 78.13,
+    "amount": 28.13
+  },
+  "Entroncamento": {
+    "label": "Entroncamento, Portugal",
+    "km": 220.82,
+    "amount": 79.5
+  },
+  "Vila Franca de Xira": {
+    "label": "Vila Franca de Xira, Portugal",
+    "km": 59.08,
+    "amount": 21.27
+  },
+  "Lourinhã": {
+    "label": "Lourinhã, Portugal",
+    "km": 130.65,
+    "amount": 47.03
+  },
+  "Rio Maior": {
+    "label": "Rio Maior, Portugal",
+    "km": 149.26,
+    "amount": 53.73
+  },
+  "Almeirim": {
+    "label": "Almeirim, Portugal",
+    "km": 174.38,
+    "amount": 62.78
+  },
+  "Peniche": {
+    "label": "Peniche, Portugal",
+    "km": 195.93,
+    "amount": 70.53
+  },
+  "Alenquer": {
+    "label": "Alenquer, Portugal",
+    "km": 80.34,
+    "amount": 28.92
+  },
+  "Mafra": {
+    "label": "Mafra, Portugal",
+    "km": 71.59,
+    "amount": 25.77
+  },
+  "Samora Correia": {
+    "label": "Samora Correia, Portugal",
+    "km": 78.13,
+    "amount": 28.13
+  }
+}

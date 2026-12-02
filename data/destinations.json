@@ -1,0 +1,189 @@
+{
+  "_comment": "Client cities/towns in Portugal: only cities and medium-sized towns (roughly 20k+ inhabitants in the municipality, or a notable business centre), no villages. km = rough one-way road distance from Lisbon, only used to pick candidates; the real distance comes from Factorial and is cached in measured.json.",
+  "towns": [
+    {
+      "name": "Seixal",
+      "km": 22
+    },
+    {
+      "name": "Alverca do Ribatejo",
+      "km": 25
+    },
+    {
+      "name": "Estoril",
+      "km": 26
+    },
+    {
+      "name": "Sintra",
+      "km": 28
+    },
+    {
+      "name": "Cascais",
+      "km": 30
+    },
+    {
+      "name": "Montijo",
+      "km": 30
+    },
+    {
+      "name": "Vila Franca de Xira",
+      "km": 32
+    },
+    {
+      "name": "Barreiro",
+      "km": 35
+    },
+    {
+      "name": "Moita",
+      "km": 35
+    },
+    {
+      "name": "Palmela",
+      "km": 42
+    },
+    {
+      "name": "Sesimbra",
+      "km": 42
+    },
+    {
+      "name": "Samora Correia",
+      "km": 44
+    },
+    {
+      "name": "Mafra",
+      "km": 45
+    },
+    {
+      "name": "Setúbal",
+      "km": 46
+    },
+    {
+      "name": "Alenquer",
+      "km": 48
+    },
+    {
+      "name": "Benavente",
+      "km": 50
+    },
+    {
+      "name": "Torres Vedras",
+      "km": 55
+    },
+    {
+      "name": "Azambuja",
+      "km": 55
+    },
+    {
+      "name": "Cartaxo",
+      "km": 64
+    },
+    {
+      "name": "Lourinhã",
+      "km": 66
+    },
+    {
+      "name": "Santarém",
+      "km": 77
+    },
+    {
+      "name": "Rio Maior",
+      "km": 80
+    },
+    {
+      "name": "Almeirim",
+      "km": 82
+    },
+    {
+      "name": "Caldas da Rainha",
+      "km": 90
+    },
+    {
+      "name": "Peniche",
+      "km": 92
+    },
+    {
+      "name": "Montemor-o-Novo",
+      "km": 105
+    },
+    {
+      "name": "Alcobaça",
+      "km": 115
+    },
+    {
+      "name": "Torres Novas",
+      "km": 116
+    },
+    {
+      "name": "Entroncamento",
+      "km": 120
+    },
+    {
+      "name": "Fátima",
+      "km": 130
+    },
+    {
+      "name": "Évora",
+      "km": 135
+    },
+    {
+      "name": "Ourém",
+      "km": 135
+    },
+    {
+      "name": "Tomar",
+      "km": 140
+    },
+    {
+      "name": "Leiria",
+      "km": 145
+    },
+    {
+      "name": "Marinha Grande",
+      "km": 145
+    },
+    {
+      "name": "Abrantes",
+      "km": 150
+    },
+    {
+      "name": "Santiago do Cacém",
+      "km": 150
+    },
+    {
+      "name": "Sines",
+      "km": 160
+    },
+    {
+      "name": "Pombal",
+      "km": 170
+    },
+    {
+      "name": "Beja",
+      "km": 175
+    },
+    {
+      "name": "Figueira da Foz",
+      "km": 195
+    },
+    {
+      "name": "Coimbra",
+      "km": 205
+    },
+    {
+      "name": "Elvas",
+      "km": 215
+    },
+    {
+      "name": "Portalegre",
+      "km": 220
+    },
+    {
+      "name": "Cantanhede",
+      "km": 220
+    },
+    {
+      "name": "Castelo Branco",
+      "km": 230
+    }
+  ]
+}

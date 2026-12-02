@@ -1,0 +1,76 @@
+[
+  {
+    "month": "2026/11",
+    "date": "2026-11-20",
+    "destination": "Santarém",
+    "label": "Santarém, Portugal",
+    "km": 153.32,
+    "amount": 55.2,
+    "source": "imported from Factorial"
+  },
+  {
+    "month": "2026/11",
+    "date": "2026-11-25",
+    "destination": "Marateca",
+    "label": "Marateca, Portugal",
+    "km": 115.38,
+    "amount": 41.54,
+    "source": "imported from Factorial"
+  },
+  {
+    "month": "2026/12",
+    "date": "2026-12-02",
+    "destination": "Santiago do Cacém",
+    "label": "Santiago do Cacém, Portugal",
+    "km": 283.98,
+    "amount": 102.23
+  },
+  {
+    "month": "2026/12",
+    "date": "2026-12-02",
+    "destination": "Ourém",
+    "label": "Ourém, Portugal",
+    "km": 261.27,
+    "amount": 94.06
+  },
+  {
+    "month": "2026/12",
+    "date": "2026-12-02",
+    "destination": "Pombal",
+    "label": "Pombal, Portugal",
+    "km": 326.07,
+    "amount": 117.39
+  },
+  {
+    "month": "2026/12",
+    "date": "2026-12-02",
+    "destination": "Rio Maior",
+    "label": "Rio Maior, Portugal",
+    "km": 149.26,
+    "amount": 53.73
+  },
+  {
+    "month": "2026/12",
+    "date": "2026-12-02",
+    "destination": "Cascais",
+    "label": "Cascais, Portugal",
+    "km": 78.13,
+    "amount": 28.13
+  },
+  {
+    "month": "2026/12",
+    "date": "2026-12-02",
+    "destination": "Santarém",
+    "label": "Santarém, Portugal",
+    "km": 153.32,
+    "amount": 55.2
+  },
+  {
+    "month": "2026/12",
+    "date": "2026-12-02",
+    "destination": "Coimbra",
+    "label": "Coimbra, Portugal",
+    "km": 395.09,
+    "amount": 142.23
+  }
+]
